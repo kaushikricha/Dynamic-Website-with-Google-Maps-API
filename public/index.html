@@ -7,17 +7,30 @@
         <meta name="author" content="Richa Sharma Kaushik">
         <title>Weather Forecast</title>
         <link rel="stylesheet" href="style.css">
-
+        <script src="index.js" type="text/javascript"></script>
+        
         <style>
             .forecast-period{
                 color: rgb(36, 27, 27);
                 background-color: rgb(218, 224, 126);
             }
 
-        
+            #mainMap {
+                height: 400px;
+                width: 100%;
+                margin-bottom: 20px;
+            }
         </style>
+
+        <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAFftRTb_2p-BPsZlyIc1nW9KJV98ryQ1k&callback=initMap">
+
+        </script>
+
     </head> 
+
     <body>
+        <div id="mainMap"></div>
 
         <div class="container">
             
