@@ -65,7 +65,7 @@ document.querySelector(".mybutton").addEventListener("click", async function () 
             card.innerHTML = `
                 <h3>${period.name}</h3>
                 <p><span class="label">Temperature: </span> ${period.temperature}°${period.temperatureUnit}
-                <p><span class="label">Wind: </span> ${period.windSpeed}${period.windDirection}</p>
+                <p><span class="label">Wind: </span> ${period.windSpeed} ${period.windDirection}</p>
                 <p><span class="label">Forecast: </span> ${period.shortForecast}</p>
                 `;
             
